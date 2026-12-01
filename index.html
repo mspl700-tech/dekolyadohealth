@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Анастасия Де-Колядо - нутрициолог</title>
-<meta name="description" content="Персональное сопровождение по питанию и образу жизни. Глубокая диагностика, коучинговый подход, программы от 2 месяцев.">
+<meta name="description" content="Разбор анализов в контексте питания, персональная стратегия и онлайн-сопровождение с нутрициологом Анастасией Де-Колядо.">
 <meta name="theme-color" content="#EFE5D7">
 <meta property="og:title" content="Анастасия Де-Колядо - нутрициолог">
-<meta property="og:description" content="Перепробовали все диеты, а вес возвращается? Персональное питание и сопровождение.">
+<meta property="og:description" content="Питание и превентивное здоровье. Разбор анализов, персональная стратегия и сопровождение.">
 <meta property="og:image" content="https://dekolyadohealth.ru/img/portrait-960.jpg">
 <link rel="preload" href="fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
@@ -112,7 +112,7 @@ section{padding:96px 0}
 
 /* pricing */
 .prices{background:var(--paper)}
-.tiers{display:grid;grid-template-columns:1fr 1.18fr 1fr;gap:20px;margin-top:52px;align-items:stretch}
+.tiers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:52px;align-items:stretch}
 .tier{display:flex;flex-direction:column;padding:34px 30px;border-radius:22px;background:var(--ivory)}
 .tier h3{font-size:34px}
 .tier .term{margin-top:6px;font-size:15px;color:var(--muted)}
@@ -122,14 +122,16 @@ section{padding:96px 0}
 .tier li{position:relative;padding-left:24px}
 .tier li::before{content:"";position:absolute;left:0;top:.5em;width:9px;height:9px;border-radius:50%;background:var(--teal)}
 .tier .btn{margin-top:auto;align-self:flex-start}
-.tier.main{background:var(--teal);color:var(--paper);padding:44px 36px;margin-block:-14px}
+.tier.main{background:var(--teal);color:var(--paper);padding:34px 30px}
 .tier.main h3,.tier.main .price{color:var(--paper)}
 .tier.main .term,.tier.main .note{color:#D6E4E2}
 .tier.main li::before{background:var(--ivory)}
 .tier.main .btn{background:var(--paper);color:var(--teal);border-color:var(--paper)}
 .tier.main .btn:hover{background:var(--ivory)}
-.focus{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-.focus span{font-size:13px;padding:5px 12px;border-radius:999px;border:1px solid rgba(250,246,240,.45)}
+#analysis-review{scroll-margin-top:100px}
+.review-example{margin-top:24px;padding:24px 30px;border:1px solid #DCCFBE;border-radius:22px}
+.review-example summary{cursor:pointer;font-weight:700;color:var(--teal)}
+.review-example p{margin-top:12px}
 @media (max-width:960px){.tiers{grid-template-columns:1fr;max-width:560px}.tier.main{margin-block:0}}
 
 /* doctor */
@@ -156,14 +158,14 @@ section{padding:96px 0}
 .about{background:var(--paper)}
 .about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
 .about figure{margin:0;position:sticky;top:110px}
-.about figure img{border-radius:220px 220px 22px 22px;aspect-ratio:4/5;object-fit:cover;object-position:52% 30%;width:100%}
+.about figure img{display:block;height:auto;border-radius:220px 220px 22px 22px;aspect-ratio:4/5;object-fit:cover;object-position:52% 30%;width:100%}
 .about figcaption{margin-top:14px;font-size:14px;color:var(--muted)}
 .about .text{max-width:60ch}
 .about .text h2{margin-bottom:28px}
 .about .text p{margin-top:16px;font-size:18px}
 .about .text .cred{font-weight:700;color:var(--teal);margin-top:0}
 .about .text .big{font-family:var(--serif);font-size:30px;line-height:1.2;color:var(--burgundy);margin:30px 0 8px}
-@media (max-width:860px){.about .wrap{grid-template-columns:1fr;gap:32px}.about figure{position:static;max-width:360px}}
+@media (max-width:860px){.about .wrap{grid-template-columns:1fr;gap:32px}.about figure{position:static;width:min(160px,100%)}.about figure img{height:auto;aspect-ratio:4/5}}
 
 /* final */
 .final{background:var(--teal);color:var(--paper);text-align:center;padding:110px 0}
@@ -242,7 +244,7 @@ footer p{max-width:62ch}
       <a href="#prices">Программы</a>
       <a href="#free">Бесплатно</a>
       <a href="#about">Обо мне</a>
-      <a class="btn btn-fill" href="https://t.me/redmice" target="_blank" rel="noopener">Записаться</a>
+      <a class="btn btn-fill" href="https://t.me/dekolyado_health" target="_blank" rel="noopener">Записаться</a>
     </nav>
   </div>
 </header>
@@ -255,11 +257,11 @@ footer p{max-width:62ch}
   <div class="sun" aria-hidden="true"></div>
   <div class="wrap">
     <div>
-      <h1 id="h1">Перепробовали все диеты, а вес возвращается?</h1>
-      <p class="lead">Разберемся, что нужно именно вашему организму, и выстроим питание, от которого не захочется сбежать через месяц.</p>
-      <p class="who">Анастасия Де-Колядо, нутрициолог. Персональное сопровождение онлайн.</p>
+      <h1 id="h1">Питание и превентивное здоровье</h1>
+      <p class="lead">Помогу разобраться в результатах чекапа в контексте питания и образа жизни. Определим, какие вопросы стоит обсудить с врачом и с каких изменений в рационе начать.</p>
+      <p class="who">Анастасия Де-Колядо, дипломированный нутрициолог МИФИМ. Работаю онлайн.</p>
       <div class="ctas">
-        <a class="btn btn-fill" href="#prices">Выбрать программу</a>
+        <a class="btn btn-fill" href="#analysis-review">Разбор анализов · 5 000 ₽</a>
         <a class="btn btn-line" href="https://t.me/dekolyado_nutricheck_bot" target="_blank" rel="noopener">Пройти Нутри-чек бесплатно</a>
       </div>
     </div>
@@ -287,11 +289,11 @@ footer p{max-width:62ch}
   <div class="wrap">
     <h2 id="h-pain">Узнаете себя?</h2>
     <ul>
-      <li>Худеете на диете, а потом вес возвращается с запасом</li>
+      <li>Получили результаты чекапа и хотите понять, что обсудить с врачом</li>
       <li>К обеду уже нет сил, а вечером тянет на сладкое</li>
       <li>Стараетесь питаться правильно, но самочувствие не меняется</li>
       <li>Вздутие, тяжесть и дискомфорт стали привычными</li>
-      <li>Анализы в норме, а чувствуете себя все равно плохо</li>
+      <li>Хотите выстроить питание под рабочий график или регулярные тренировки</li>
       <li>Знаете, что пора менять питание, но не понимаете, с чего начать</li>
     </ul>
     <p class="after">Со всем этим можно работать. Начнем с того, что разберемся в вашей ситуации.</p>
@@ -310,15 +312,15 @@ footer p{max-width:62ch}
 <section class="how" id="how" aria-labelledby="h-how">
   <div class="wrap">
     <div class="head">
-      <h2 id="h-how">Почему в этот раз получится</h2>
-      <p class="intro">Быстрых результатов, которые потом откатываются, у меня не будет. Мы работаем минимум два месяца: за это время привычки успевают закрепиться и больше не держатся на силе воли.</p>
+      <h2 id="h-how">Как я работаю</h2>
+      <p class="intro">Начать можно с разового разбора анализов. В сопровождении мы поэтапно меняем питание и привычки и смотрим, как эти изменения вписываются в вашу жизнь.</p>
     </div>
     <ol class="steps">
       <li><div><h3>Знакомство</h3><p>Обсуждаем вашу цель, историю и то, что вы уже пробовали.</p></div></li>
-      <li><div><h3>Глубокая диагностика</h3><p>Опросники по питанию, пищеварению и образу жизни, визуальная оценка, ваши анализы в контексте питания.</p></div></li>
+      <li><div><h3>Разбор рациона и анализов</h3><p>Сопоставляем привычное питание, результаты опросника и имеющиеся анализы. Формулируем вопросы для врача.</p></div></li>
       <li><div><h3>Стратегия</h3><p>Персональный план: питание, сон, привычки, среда дома.</p></div></li>
       <li><div><h3>Внедрение и сопровождение</h3><p>Меняем по шагу, без резких запретов. Я на связи в чате, разбираю ваши тарелки, помогаю пройти срывы, праздники и поездки.</p></div></li>
-      <li><div><h3>Итоги и новая цель</h3><p>Контрольная диагностика: сравниваем, что изменилось, и решаем, куда двигаться дальше.</p></div></li>
+      <li><div><h3>Итоги и новая цель</h3><p>Сверяемся с вашей целью и определяем следующие шаги.</p></div></li>
     </ol>
   </div>
 </section>
@@ -328,47 +330,57 @@ footer p{max-width:62ch}
   <div class="wrap">
     <h2 id="h-prices">Выберите свой формат</h2>
     <div class="tiers">
-      <article class="tier">
-        <h3>Старт</h3>
-        <p class="term">Разовая консультация</p>
+      <article class="tier main" id="analysis-review">
+        <h3>Разбор анализов</h3>
+        <p class="term">Разовая онлайн-консультация</p>
         <p class="price">5 000 ₽</p>
-        <p class="note">Чтобы понять, с чего начать.</p>
         <ul>
-          <li>Диагностика по опросникам и анализам</li>
-          <li>Персональный план на 2-4 недели</li>
-          <li>Если продолжите в программе, стоимость засчитается</li>
+          <li>Обсудим имеющиеся результаты в контексте питания и образа жизни.</li>
+          <li>Составим список вопросов для врача: какие показатели обсудить и стоит ли уточнить необходимость дополнительных обследований.</li>
+          <li>Наметим первые шаги по питанию.</li>
         </ul>
-        <a class="btn btn-line" href="https://t.me/redmice" target="_blank" rel="noopener">Записаться</a>
+        <a class="btn btn-line" href="https://t.me/dekolyado_health" target="_blank" rel="noopener" aria-label="Записаться: Разбор анализов">Записаться</a>
       </article>
-      <article class="tier main">
-        <h3>Основная программа</h3>
-        <p class="term">2 месяца сопровождения</p>
+      <article class="tier">
+        <h3>Персональная стратегия питания</h3>
+        <p class="term">План для самостоятельного внедрения</p>
+        <p class="price">15 000 ₽</p>
+        <ul>
+          <li>Разбор рациона, опросника и имеющихся анализов.</li>
+          <li>Персональная схема питания: как собирать тарелку под вашу задачу и какие изменения внедрить первыми.</li>
+        </ul>
+        <a class="btn btn-line" href="https://t.me/dekolyado_health" target="_blank" rel="noopener" aria-label="Записаться: Персональная стратегия питания">Записаться</a>
+      </article>
+      <article class="tier">
+        <h3>Стратегия и сопровождение</h3>
+        <p class="term">2 месяца</p>
         <p class="price">20 000 ₽</p>
         <ul>
-          <li>Глубокая диагностика</li>
-          <li>Питание под вашу цель:
-            <div class="focus"><span>снижение веса</span><span>спортивное питание</span><span>энергия</span><span>иммунитет</span><span>здоровье кишечника</span><span>антистресс</span></div>
-            <span class="note" style="display:block;margin-top:8px">и другие направления, которые подберем на диагностике</span>
-          </li>
-          <li>Сон, привычки, экология дома</li>
-          <li>Мотивация и постановка целей</li>
-          <li>Ежедневное сопровождение в чате с разбором тарелок</li>
+          <li>Всё, что входит в персональную стратегию питания.</li>
+          <li>Ежедневная обратная связь в чате по дневнику питания и тарелкам.</li>
+          <li>Поэтапная настройка рациона и привычек под ваш график.</li>
         </ul>
-        <a class="btn" href="https://t.me/redmice" target="_blank" rel="noopener">Записаться</a>
+        <a class="btn btn-line" href="https://t.me/dekolyado_health" target="_blank" rel="noopener" aria-label="Записаться: Стратегия и сопровождение">Записаться</a>
       </article>
       <article class="tier">
         <h3>Longevity</h3>
-        <p class="term">3 месяца сопровождения</p>
+        <p class="term">3 месяца</p>
         <p class="price">40 000 ₽</p>
-        <p class="note">Все из основной программы, плюс:</p>
         <ul>
-          <li>Разбор генетического теста в части питания</li>
-          <li>Еженедельные созвоны</li>
-          <li>Контрольная диагностика в конце и план на следующий этап</li>
+          <li>Всё, что входит в стратегию и сопровождение.</li>
+          <li>Разбор генетического теста в контексте питания.</li>
+          <li>Еженедельные созвоны и план на следующий этап.</li>
         </ul>
-        <a class="btn btn-line" href="https://t.me/redmice" target="_blank" rel="noopener">Записаться</a>
+        <a class="btn btn-line" href="https://t.me/dekolyado_health" target="_blank" rel="noopener" aria-label="Записаться: Longevity">Записаться</a>
       </article>
     </div>
+    <details class="review-example">
+      <summary>Посмотреть пример разбора</summary>
+      <p>Учебная ситуация. Человек получил результаты липидного профиля и хочет понять, что делать дальше. В будни часто пропускает обед и перекусывает между встречами.</p>
+      <p><strong>Что обсуждаем.</strong> Смотрим, как устроено питание в обычную неделю и какие изменения реально впишутся в график.</p>
+      <p><strong>Что взять на приём к врачу.</strong> Результаты обследований и вопросы о том, как оценивается липидный профиль с учётом личной и семейной истории и нужно ли уточнить какие-либо показатели.</p>
+      <p><strong>С чего начать.</strong> Подобрать два варианта обеда, которые удобно взять с собой или заказать в рабочий день.</p>
+    </details>
   </div>
 </section>
 
@@ -377,7 +389,7 @@ footer p{max-width:62ch}
   <div class="wrap">
     <h2 id="h-doc">Уже лечитесь у врача? Подключусь к вашей команде</h2>
     <div>
-      <p>Если у вас есть заболевание и вы уже наблюдаетесь у врача, я с удовольствием возьму вас в работу.</p>
+      <p>Если вы наблюдаетесь у врача, я помогу встроить его рекомендации по питанию в ваш обычный график: подобрать привычные продукты, продумать приёмы пищи и постепенно закрепить изменения.</p>
       <p>Лечение остается за врачом. Я помогаю выстроить питание и привычки так, чтобы назначения работали лучше, а путь к результату был понятнее, спокойнее и устойчивее.</p>
     </div>
   </div>
@@ -402,7 +414,7 @@ footer p{max-width:62ch}
       </div>
       <div class="free-item">
         <h3>Нутри-чек</h3>
-        <p>Короткий опросник в Telegram. Покажет, где сейчас ваши слабые места в питании и образе жизни.</p>
+        <p>Короткий опросник в Telegram. Поможет оценить баланс привычного рациона.</p>
         <span class="meta">Telegram-бот, 5 минут</span>
         <a class="btn btn-line" href="https://t.me/dekolyado_nutricheck_bot" target="_blank" rel="noopener">Пройти</a>
       </div>
@@ -414,16 +426,14 @@ footer p{max-width:62ch}
   <div class="greens" data-set="about" aria-hidden="true"></div>
   <div class="wrap">
     <figure>
-      <img src="img/portrait-960.jpg" alt="Анастасия Де-Колядо" width="960" height="960">
+      <img src="img/portrait-560.jpg" srcset="img/portrait-560.jpg 560w, img/portrait-960.jpg 960w" sizes="(max-width: 860px) 160px, 40vw" alt="Анастасия Де-Колядо" width="560" height="560" loading="lazy">
     </figure>
     <div class="text">
-      <h2 id="h-about">Я тоже через это прошла</h2>
-      <p class="cred">Анастасия Де-Колядо, дипломированный нутрициолог Международного института функциональной интегративной медицины (МИФИМ).</p>
-      <p>Я всю жизнь была склонна к полноте, хотя спортом занималась всегда. Перепробовала, кажется, все: яблоки с кефиром, йогурты с отрубями, кето. Последняя диета закончилась проблемами со здоровьем: загустела желчь, нарушился липидный обмен.</p>
-      <p>Тогда я впервые всерьез занялась своим здоровьем. Прошла полноценные чекапы, познакомилась с врачами интегративной медицины, сдала генетику и наконец поняла, как устроен мой метаболизм: как мне питаться, сколько двигаться и что поддерживать.</p>
-      <p class="big">Итог - минус 10 кг и спокойная работа желчного и всего ЖКТ. Без камней, без голодовок и без возвращения к старому весу.</p>
-      <p>Генетика стала для меня точкой опоры: она показывает, что подходит именно вашему организму. Поэтому с клиентами я тоже работаю с генетическими особенностями, когда это помогает точнее выстроить питание.</p>
-      <p>Теперь я знаю, насколько питание и образ жизни влияют на здоровье и на то, как мы живем каждый день. И хочу, чтобы вокруг было больше людей, которые едят разнообразно, чувствуют себя хорошо и радуются жизни.</p>
+      <h2 id="h-about">Анастасия Де-Колядо</h2>
+      <p class="cred">Дипломированный нутрициолог МИФИМ.</p>
+      <p>Когда я впервые обратилась к специалисту по превентивному питанию, у меня уже были нарушения липидного обмена и проблемы с желчным пузырём. Тогда я начала менять питание и образ жизни, следить за самочувствием и смотреть, как меняются показатели от обследования к обследованию.</p>
+      <p>У меня синдром Жильбера. Раньше билирубин был повышен, а уже больше четырёх лет он держится в референсном диапазоне. Ситуация с желчным пузырём стабилизировалась. За это время я также снизила вес на 10 кг.</p>
+      <p>Этот опыт повлиял на то, как я работаю сегодня. На консультации я сопоставляю результаты анализов с тем, как человек питается и живёт. Вместе определяем, какие вопросы стоит обсудить с врачом и с каких изменений в рационе начать.</p>
     </div>
   </div>
 </section>
@@ -432,9 +442,9 @@ footer p{max-width:62ch}
   <div class="sun" aria-hidden="true"></div>
   <div class="ph" aria-hidden="true"><img src="img/banana-light.jpg" srcset="img/banana-light-s.jpg 800w, img/banana-light.jpg 1400w" sizes="100vw" alt=""></div>
   <div class="wrap">
-    <h2 id="h-final">Хватит начинать с понедельника</h2>
-    <p>Напишите мне в Telegram - расскажу, какая программа подойдет именно вам.</p>
-    <a class="btn" href="https://t.me/redmice" target="_blank" rel="noopener">Написать в Telegram</a>
+    <h2 id="h-final">Обсудим, с чего начать</h2>
+    <p>Напишите мне в Telegram и расскажите, с каким запросом хотите поработать. Подберём подходящий формат.</p>
+    <a class="btn" href="https://t.me/dekolyado_health" target="_blank" rel="noopener">Написать в Telegram</a>
     <div class="social">
       <a href="https://t.me/dekolyadohealth" target="_blank" rel="noopener">Telegram-канал</a>
       <a href="https://instagram.com/dekolyado.health" target="_blank" rel="noopener">Instagram</a>
